@@ -3,4 +3,4 @@
 3. [Circumference](https://github.com/MauroQuaglia/cartesius/wiki/Circumference)
 4. [Parabola](https://github.com/MauroQuaglia/cartesius/wiki/Parabola)
 5. [Ellipse](https://github.com/MauroQuaglia/cartesius/wiki/Ellipse)
-6. [Hiperbola](https://github.com/MauroQuaglia/cartesius/wiki/Hiperbola)
+6. [Hyperbola](https://github.com/MauroQuaglia/cartesius/wiki/Hyperbola)
