@@ -3,16 +3,21 @@ A **circumference** is the locus of points in the plan for which the distance fr
 
 In compact form:
 `
-|PC| = d;
-where P is a point, 
-C the center and,
-d > 0.
+dist(P, C) = r, where P is a point, C the center and r > 0 the radius.
 `
+
 ***
 
 Circumference is a _conic_ and the general equation is:
+(x - x<sub>0</sub>)<sup>2</sup> + (y - y<sub>0</sub>)<sup>2</sup> = r<sup>2</sup>
+where C(x<sub>0</sub>, y<sub>0</sub>) is the center and r > 0 the radius.
 
-    x^2 + y^2 + dx + ey + f = 0;
-    with d, e, f in R;
+This equation can also be written as: x<sup>2</sup> + y<sup>2</sup> + ax + by + c = 0, with a, b, c &isin; &real;
 
-You can create all circumferences in the plan.
+***
+
+You can create all circumferences in the plan in some way:
+* `.new(x:, y:, k:) where x is the coefficient of x, y the coefficient of y and k the known term`
+* `.by_definition(center:, radius:) where center is a Point and radius a number > 0`
+* `.by_diameter(diameter:) where diameter is a Segment` 
+* `.by_points(point1:, point2:, point3:) where point1, point2 and point3 are Point objects.`
