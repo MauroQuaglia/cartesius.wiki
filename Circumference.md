@@ -1,7 +1,5 @@
 ### Definition
-A **circumference** is the locus of points in the plan for which the distance from one fixed points (the center) is constant.
-
-***
+A **circumference** is the locus of points in the plan for which the distance from one fixed points, the center, is constant.
 
 In symbols:
 
