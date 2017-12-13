@@ -4,9 +4,9 @@ A **parabola** is the locus of points in the plan for which the distance from a 
 In compact form:
 `
 dist(P, d) = dist(P, F)
+`
 where P is a point, d the directrix line and F the focus
 where P &notin; d
-`
 
 ***
 
