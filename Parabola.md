@@ -3,8 +3,9 @@ A **parabola** is the locus of points in the plan for which the distance from a 
 
 In compact form:
 `
-dist(P, d) = dist(P, F), where P is a point, d the directrix line and F the focus.
-P not in d
+dist(P, d) = dist(P, F)
+where P is a point, d the directrix line and F the focus
+where P &notin; d
 `
 
 ***
@@ -12,11 +13,11 @@ P not in d
 Parabola is a _conic_ and the general equation is:
 y = ax<sup>2</sup> + bx + c
 
-This equation can also be written as: ax<sup>2</sup> - + bx -y + c = 0, with a, b, c &isin; &real;
+This equation can also be written as: ax<sup>2</sup> + bx - y + c = 0, with a, b, c &isin; &real;
 
 ***
 
-You can create all the parabola in the plan with directrix  in some way:
+You can create all the parabola in the plan with axis of simmetry parallel to te y-axis.
 * `.new(x:, y:, k:) where x is the coefficient of x, y the coefficient of y and k the known term`
 * `.by_definition(center:, radius:) where center is a Point and radius a number > 0`
 * `.by_diameter(diameter:) where diameter is a Segment` 
