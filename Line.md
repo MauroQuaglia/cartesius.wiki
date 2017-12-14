@@ -5,9 +5,22 @@ In compact form: `y = mx + q` or `x = h`
 
 ***
 
+Note that all lines can be represented by only one equation
+`ax + by + c = 0`
+* where a, b, c &isin; &real;
+
+***
+
 You can create all lines in the plan:
 * `.new(x:, y:, k:)` 
-* `.create(slope:, known_term:)`
-* `.horizontal(known_term:)`
-* `.vertical(known_term:)`
-* `.by_points(point1:, point2:)`
+x&isin;&real; is the coefficient of x  <br/>
+y&isin;&real; is the coefficient of y  <br/>
+k&isin;&real; is the y-intercept
+
+* `.create(slope:, known_term:)`  <br/>
+slope&isin;&real; is the slope of the line  <br/>
+known_term&isin;&real; is the y-intercept
+
+* `.horizontal(known_term:)` where known_term &isin; &real; is the y-intercept.
+* `.vertical(known_term:)` where known_term &isin; &real; is the x-intercept.
+* `.by_points(point1:, point2:)` where point1 and point2 are points.
