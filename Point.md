@@ -9,4 +9,6 @@ In compact form:
 ***
 
 You can create all points in the plan:
-* `.new(x:, y:)` where x is the abscissa and y the ordinate.
+* `.new(x:, y:)` <br/>
+x is the abscissa <br/> 
+y is the ordinate
