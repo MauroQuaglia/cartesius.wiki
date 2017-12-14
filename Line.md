@@ -12,7 +12,7 @@ Note that all lines can be represented by only one equation
 ***
 
 You can create all lines in the plan:
-* `.new(x:, y:, k:)` 
+* `.new(x:, y:, k:)` <br/>
 x&isin;&real; is the coefficient of x  <br/>
 y&isin;&real; is the coefficient of y  <br/>
 k&isin;&real; is the y-intercept
@@ -21,6 +21,11 @@ k&isin;&real; is the y-intercept
 slope&isin;&real; is the slope of the line  <br/>
 known_term&isin;&real; is the y-intercept
 
-* `.horizontal(known_term:)` where known_term &isin; &real; is the y-intercept.
-* `.vertical(known_term:)` where known_term &isin; &real; is the x-intercept.
-* `.by_points(point1:, point2:)` where point1 and point2 are points.
+* `.horizontal(known_term:)` <br/>
+known_term&isin;&real; is the y-intercept.
+
+* `.vertical(known_term:)` <br/>
+known_term&isin;&real; is the x-intercept.
+
+* `.by_points(point1:, point2:)` <br/>
+point1 and point2 are points.
