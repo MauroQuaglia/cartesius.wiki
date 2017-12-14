@@ -1,4 +1,13 @@
-A ellipse is the locus of points in the plan for which the sum of the distances from two fixed points (the foci) is constant.
+### Definition
+The **ellipse** is the locus of points in the plan for which the sum of the distances from two fixed points, the foci, is constant.
+
+In compact form:
+`
+| dist(P, F1) + dist(P, F2) | = d
+`
+* where P is a point, and F1, F2 the foci;
+* where P &notin; d
+
 
 In symbols:
 
