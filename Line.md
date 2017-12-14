@@ -15,9 +15,9 @@ You can create all lines in the plan:
 * `.new(x:, y:, k:)` --> `ax + by + c = 0` <br/>
 x&isin;&real; is the coefficient of x  <br/>
 y&isin;&real; is the coefficient of y  <br/>
-k&isin;&real; is the known term.
+k&isin;&real; is the known term
 
-* `.create(slope:, known_term:)` --> `y = mx +q`  <br/>
+* `.create(slope:, known_term:)` --> `y = mx + q`  <br/>
 slope&isin;&real; is the slope of the line  <br/>
 known_term&isin;&real; is the y-intercept
 
