@@ -1,18 +1,7 @@
 The **line** is a fundamental entity and there isn't a definition. 
 
-In compact form:
-`
-y = mx + q
-`
-* where m, q &isin; 
-
-or
-
-`
-x = h
-`
-* where h &isin; 
-
+In compact form: `y = mx + q` or `x = h`
+* where m, q, h &isin; &real;
 
 ***
 
