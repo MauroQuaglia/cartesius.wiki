@@ -1,9 +1,12 @@
 The **point** is a fundamental entity and there isn't a definition. 
 
+In compact form:
+`
+(a, b)
+`
+* where a, b &isin; &real;
 
-The general equation is like:
+***
 
-    x^2 + y^2 + dx + ey + f = 0; 
-    with d, e, f in R.
-
-You can create all points in the plan.
+You can create all points in the plan:
+* `.new(x:, y:)` where x is the abscissa and y the ordinate.
