@@ -23,3 +23,13 @@ You can create all ellipses with axes parrallel to coordinate axes in some way:
 * `.new(x2:, y2:, x:, y:, k:)` <br/>
 where x2 is the coefficient of x<sup>2</sup>, y2 the coefficient of y<sup>2</sup>, x the coefficient of x, y the coefficient of y and k the known term.
 
+* `.by_axes(transverse_axis:, not_transverse_axis:)` <br/>
+where transverse_axis and not_transverse_axis are segments.
+
+* `.by_definition(focus1:, focus2:, distance:)` <br/>
+where focus1 and focus2 are points and distance a positive number.
+
+* `.by_points(center:, vertex:, point:)` <br/>
+where center, vertex and point are points.
+
+
