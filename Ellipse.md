@@ -11,7 +11,7 @@ In compact form:
 ***
 
 Ellipse is a _conic_ and the general equation is:
-<sup>(x-x0)^2</sup>&frasl;<sub>a</sub>
+<sup>(x - x<sub>0</sub>)<sup>2</sup></sup>&frasl;<sub>a<sup>2</sup></sub>
 
     ax^2 + by^2 + dx + ey + f = 0
     with a, b, d, e, f in R;
