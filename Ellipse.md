@@ -15,3 +15,19 @@ Ellipse is a _conic_ and the general equation is:
 where C(x<sub>0</sub>, y<sub>0</sub>) is the center and a > 0, b > 0 the length of the semi axes.
 
 This equation can also be written as: mx<sup>2</sup> + ny<sup>2</sup> + px + qy + c = 0, with coefficients real.
+
+***
+
+
+You can create all ellipses with axes parrallel to coordinate axes in some way:
+* `.new(x2:, y2:, x:, y:, k:)` <br/>
+where x2 is the coefficient of x<sup>2</sup>, y2 the coefficient of y<sup>2</sup>, x the coefficient of x, y the coefficient of y and k the known term.
+
+* `.by_axes(major_axis:, minor_axis:)` <br/>
+where major_axis and minor_axis are segments.
+
+* `.by_definition(focus1:, focus2:, distance:)` <br />
+where focus1 and focus2 are points and distance a positive number.
+
+* `.by_points(center:, point1:, point2:)` <br />
+where center, point1, point2 are points.
