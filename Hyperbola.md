@@ -11,7 +11,7 @@ In compact form:
 ***
 
 Hyperbola is a _conic_ and the general equation is:
-<sup>(x - x<sub>0</sub>)<sup>2</sup></sup>&frasl;<sub>a<sup>2</sup></sub> + <sup>(y - y<sub>0</sub>)<sup>2</sup></sup>&frasl;<sub>b<sup>2</sup></sub> = &plusmn;1
+<sup>(x - x<sub>0</sub>)<sup>2</sup></sup>&frasl;<sub>a<sup>2</sup></sub> - <sup>(y - y<sub>0</sub>)<sup>2</sup></sup>&frasl;<sub>b<sup>2</sup></sub> = &plusmn;1
 where C(x<sub>0</sub>, y<sub>0</sub>) is the center and a > 0, b > 0 the length of the semi axes.
 
 This equation can also be written as: mx<sup>2</sup> + ny<sup>2</sup> + px + qy + c = 0, with coefficients real.
