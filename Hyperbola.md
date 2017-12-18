@@ -19,7 +19,7 @@ This equation can also be written as: mx<sup>2</sup> + ny<sup>2</sup> + px + qy 
 ***
 
 
-You can create all ellipses with axes parrallel to coordinate axes in some way:
+You can create all hyperbolas with axes parrallel to coordinate axes in some way:
 * `.new(x2:, y2:, x:, y:, k:)` <br/>
 where x2 is the coefficient of x<sup>2</sup>, y2 the coefficient of y<sup>2</sup>, x the coefficient of x, y the coefficient of y and k the known term.
 
