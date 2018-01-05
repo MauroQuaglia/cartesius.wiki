@@ -5,3 +5,5 @@
 5. [Parabola](https://github.com/MauroQuaglia/cartesius/wiki/Parabola)
 6. [Ellipse](https://github.com/MauroQuaglia/cartesius/wiki/Ellipse)
 7. [Hyperbola](https://github.com/MauroQuaglia/cartesius/wiki/Hyperbola)
+8. [Angle](https://github.com/MauroQuaglia/cartesius/wiki/Angle)
+9. [Triangle](https://github.com/MauroQuaglia/cartesius/wiki/Triangle)
